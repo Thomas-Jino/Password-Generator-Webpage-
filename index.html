@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password</title>
+    <link rel="shortcut icon" href="app_icon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header-container">
+            <h1>Password Generator (Project-3)</h1>
+        </div>
+        <div class="body-container">
+            <form>
+                <label for="pass-length" class="lbl-len">Enter the length :</label>
+                <input type="number" id="pass-length">
+                <div class="checks">    
+                    <label for="Includelowercase" class="lbl-lcl">Lower case letters :</label>
+                    <label for="Includeuppercase" class="lbl-upl">Upper case letters :</label>
+                    <label for="Includenumbers" class="in-num">Include Numbers :</label>
+                    <label for="Includesymbols" class="in-sym">Include Symbols :</label>
+                    <input type="checkbox" name="Includelowercase" id="Includelowercase">
+                    <input type="checkbox" name="Includeuppercase" id="Includeuppercase">
+                    <input type="checkbox" name="Includenumbers" id="Includenumbers">
+                    <input type="checkbox" name="Includesymbols" id="Includesymbols">
+                </div>
+                <button type="submit" id="generate-btn">Generate</button>
+            </form>
+            <span id="generatedpassword"></span>
+        </div>
+        <div class="footer-container">
+            <p>This website will develop uncrackable safe password according to your specifications :)</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
